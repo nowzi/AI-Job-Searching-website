@@ -4,7 +4,7 @@
   "compilerOptions": {
     "baseUrl": ".",
     "paths": {
-      "@/*": ["./src/*"]
+      "@/*": ["Src/*"]
     },
     "noImplicitAny": false,
     "noUnusedParameters": false,
